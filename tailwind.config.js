@@ -1,5 +1,5 @@
 module.exports = {
-  content: ["./public/**/*.{html,js}"],
+  content: ["./src/**/*.{js, ts, jsx, tsx}"],
   theme: {
     extend: {},
   },
